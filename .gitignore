@@ -1,2 +1,11 @@
-compile_commands.json
-.cache
+# Ignore object files
+*.o
+
+# Ignore the st binary
+st
+
+# Ignore tags and other development files
+tags
+*.rej
+*.orig
+
